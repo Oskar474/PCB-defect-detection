@@ -1,22 +1,3 @@
----
-marp: true
-theme: gaia
-_class: lead
-paginate: true
-backgroundColor: #ffffff
-color: #222222
----
-
-<style>
-  /* 1. Najpierw ustawiamy ogromną bazę dla WSZYSTKIEGO co jest tekstem na slajdzie */
-  section, section p, section li, section span {
-    font-family: 'Segoe UI', Roboto, sans-serif !important;
-    font-size: 50px !important; /* To drastycznie powiększy zwykły tekst i listy */
-    line-height: 1.6 !important;
-  }
-
-</style>
-
 
 # Automatyczna Inspekcja Optyczna (AOI) płytek PCB
 ### Porównanie YOLO11 oraz YOLO26 w wykrywaniu defektów produkcyjnych
